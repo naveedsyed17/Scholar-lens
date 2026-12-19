@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-serif: "Source Serif 4", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+body {
+  background-color: #faf8f3;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(28,27,25,0.035) 1px, transparent 0);
+  background-size: 22px 22px;
+  color: #1c1b19;
+}
+
+::selection {
+  background: #f3e6d4;
+  color: #1c1b19;
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid #2b3a67;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
